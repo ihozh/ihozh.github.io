@@ -234,6 +234,26 @@ section {
     margin-bottom: 0.3rem;
 }
 
+.pub-links {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 0.3rem;
+}
+
+.pub-link {
+    padding: 0 8px;
+    border: 1px solid #0366d6;
+    border-radius: 4px;
+    font-size: 0.75rem;
+    line-height: 1.6;
+}
+
+.pub-link:hover {
+    background-color: #0366d6;
+    color: white;
+    text-decoration: none;
+}
+
 /* Education Section */
 .edu-entry {
     display: flex;
