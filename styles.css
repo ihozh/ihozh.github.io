@@ -103,13 +103,26 @@ section {
     margin-bottom: 0;
 }
 
-.vertical-links {
-    margin-top: 15px;
-    text-align: center;
+.icon-links {
+    margin-top: 12px;
+    display: flex;
+    justify-content: center;
+    gap: 14px;
 }
 
-.vertical-links div {
-    margin-bottom: 8px;
+.icon-links a {
+    color: #555;
+    line-height: 0;
+}
+
+.icon-links a:hover {
+    color: #0366d6;
+}
+
+.icon-links svg {
+    width: 22px;
+    height: 22px;
+    fill: currentColor;
 }
 
 .portrait-photo {
